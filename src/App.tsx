@@ -200,7 +200,7 @@ export default function App() {
             className="text-black transition-opacity hover:opacity-80"
           >
             <img
-              src="/github-favicon.svg"
+              src={`${import.meta.env.BASE_URL}github-favicon.svg`}
               alt=""
               className="h-5 w-5"
             />
