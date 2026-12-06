@@ -191,7 +191,7 @@ export default function App() {
           })}
         </nav>
 
-        <div className="flex items-center gap-3 shrink-0">
+        <div className="flex items-center gap-4 shrink-0">
           <a
             href="https://github.com/sator-imaging/jinja2typescript"
             target="_blank"
@@ -202,7 +202,7 @@ export default function App() {
             <img
               src={`${import.meta.env.BASE_URL}github-favicon.svg`}
               alt=""
-              className="h-5 w-5"
+              className="h-8 w-8"
             />
           </a>
           <button
