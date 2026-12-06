@@ -191,7 +191,7 @@ export default function App() {
           })}
         </nav>
 
-        <div className="flex items-center gap-4 shrink-0">
+        <div className="flex items-center gap-5 shrink-0">
           <a
             href="https://github.com/sator-imaging/jinja2typescript"
             target="_blank"
