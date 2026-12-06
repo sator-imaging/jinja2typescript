@@ -1,0 +1,6 @@
+{
+  "name": "Jinja 2 to TypeScript チャットテンプレート変換ツール",
+  "description": "Qwen などの難解な Jinja 2 チャットテンプレートを読みやすい TypeScript コードへ変換し、引数入力と実行結果のプレビューもできる開発者向けワークベンチ。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
