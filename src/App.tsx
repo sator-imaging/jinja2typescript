@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Check, Copy, Eraser, Github, Moon, RotateCcw, Sun } from 'lucide-react';
+import { Check, Copy, Eraser, Moon, RotateCcw, Sun } from 'lucide-react';
 import { ArgsEditor } from './components/ArgsEditor';
 import { CodeViewer } from './components/CodeViewer';
 import { OutputPreview } from './components/OutputPreview';
@@ -191,15 +191,19 @@ export default function App() {
           })}
         </nav>
 
-        <div className="flex items-center shrink-0">
+        <div className="flex items-center gap-3 shrink-0">
           <a
             href="https://github.com/sator-imaging/jinja2typescript"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub リポジトリ"
-            className="mr-3 text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100 transition-colors"
+            className="text-black transition-opacity hover:opacity-80"
           >
-            <Github className="w-5 h-5" />
+            <img
+              src="/github-favicon.svg"
+              alt=""
+              className="h-5 w-5"
+            />
           </a>
           <button
             type="button"
