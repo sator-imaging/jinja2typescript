@@ -34,7 +34,11 @@ export default function App() {
     includeComments: true,
     safeAccess: true,
   });
-  const [darkMode, setDarkMode] = useState<boolean>(false);
+  const [darkMode, setDarkMode] = useState<boolean>(() => {
+    const savedTheme = window.localStorage.getItem('jinja2typescript-theme');
+    return savedTheme === 'dark' ||
+      (savedTheme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+  });
   const [copiedTs, setCopiedTs] = useState<boolean>(false);
   const [mobileTab, setMobileTab] = useState<'jinja' | 'ts' | 'run'>('ts');
 
@@ -306,7 +310,11 @@ export default function App() {
 
           <button
             type="button"
-            onClick={() => setDarkMode((d) => !d)}
+            onClick={() => {
+              const nextDarkMode = !darkMode;
+              window.localStorage.setItem('jinja2typescript-theme', nextDarkMode ? 'dark' : 'light');
+              setDarkMode(nextDarkMode);
+            }}
             aria-label={darkMode ? 'ライトモードに切り替え' : 'ダークモードに切り替え'}
             className="p-1.5 text-slate-600 dark:text-slate-300 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-md hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer shrink-0"
           >
