@@ -202,7 +202,7 @@ export default function App() {
             <img
               src={`${import.meta.env.BASE_URL}github-favicon.svg`}
               alt=""
-              className="h-6 w-6"
+              className="h-6 w-6 dark:brightness-0 dark:invert"
             />
           </a>
           <button
